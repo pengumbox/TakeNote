@@ -26,7 +26,7 @@ TakeNote is a minimal Markdown note-taking app inspired by Obsidian.
 TakeNote is a static app — there is no build step.
 
 1. Clone or download this repository.
-2. Serve the `public/` folder over local HTTP server
+2. Serve the `public/` folder over local HTTP server (you can run `sh serve.sh` to automatically start http server using python)
 3. Open the URL in your browser
 
 That's it. Notes are stored in your browser's **IndexedDB** via [Dexie.js](https://dexie.org) and persist across sessions.

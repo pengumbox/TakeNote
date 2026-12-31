@@ -5,9 +5,10 @@
 import { state } from './state.js';
 import { persistFolder, persistFolders, deleteFolderRecord } from './storage.js';
 import { persistNote } from './storage.js';
+import { makeId } from './id.js';
 
 function makeFolderId() {
-  return 'f_' + crypto.randomUUID();
+  return makeId('f_');
 }
 
 export async function createFolder(name) {

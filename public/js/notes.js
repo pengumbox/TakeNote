@@ -4,12 +4,9 @@
 
 import { state } from './state.js';
 import { persistNote, persistNotes, deleteNoteRecord } from './storage.js';
+import { makeId } from './id.js';
 
 const TRASH_DAYS = 30;
-
-function makeId() {
-  return crypto.randomUUID();
-}
 
 export async function createNote() {
   const note = {
